@@ -26,6 +26,7 @@ vivado/
 *.ip_user_files/
 
 # Trained models
+models/
 models/*.keras
 models/*.h5
 models/*.onnx
@@ -43,4 +44,4 @@ poster/
 *.mp4
 *.zip
 *.tar.gz
-*.bin
+*.bin	
