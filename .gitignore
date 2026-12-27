@@ -1,0 +1,47 @@
+# Virtual environments
+venv/
+venv_train/
+.venv/
+__pycache__/
+*.pyc
+
+# PYNQ image
+pynq_z2_v2.7.0/
+*.img
+*.iso
+
+# Vitis / Vivado build artifacts
+vitis/
+vivado/
+*.dcp
+*.bit
+*.hwh
+*.rpt
+.autopilot/
+*.runs/
+*.gen/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+
+# Trained models
+models/
+models/*.keras
+models/*.h5
+models/*.onnx
+models/*.pt
+models/*.pth
+models/*.tflite
+
+# Dataset / large media
+dataset/
+golden/
+evidence/
+poster/
+*.ts
+*.m3u8
+*.mp4
+*.zip
+*.tar.gz
+*.bin	
