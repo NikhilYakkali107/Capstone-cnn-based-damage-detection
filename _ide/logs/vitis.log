@@ -1,0 +1,12 @@
+09:50:59 INFO  : updated workspace path: E:\Capstone
+09:51:06 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.2\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.2\data\embeddedsw\scripts\pyesw\\repo.py -st   D:\Xilinx\Vitis\2024.2\data\embeddedsw && D:\Xilinx\Vitis\2024.2\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+09:51:07 INFO  : Traceback (most recent call last):
+09:51:07 INFO  :   File "D:\Xilinx\Vitis\2024.2\data\embeddedsw\scripts\pyesw\\repo.py", line 13, in <module>
+09:51:07 INFO  :     import utils
+09:51:07 INFO  :   File "D:\Xilinx\Vitis\2024.2\data\embeddedsw\scripts\pyesw\utils.py", line 16, in <module>
+09:51:07 INFO  :     import yaml
+09:51:07 INFO  : ModuleNotFoundError: No module named 'yaml'
+09:51:07 ERROR : Error in Creating Embedded Repositories at 'E:\Capstone/_ide\.wsdata'.
+09:51:07 ERROR : Error in Creating Embedded Repositories at 'E:\Capstone/_ide\.wsdata'.
+09:51:44 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.2\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.2\data\embeddedsw\scripts\pyesw\\repo.py -st   D:\Xilinx\Vitis\2024.2\data\embeddedsw && D:\Xilinx\Vitis\2024.2\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+09:51:44 INFO  : created .gitignore file for the project E:\Capstone\vitis\workspace

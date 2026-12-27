@@ -1,0 +1,7 @@
+{
+  "workspaceRoot": "E:\\Capstone",
+  "mapping": {
+    "vitis\\conv_layer_real\\conv_layer3.cpp": "vitis\\conv_layer_real\\conv_layer3_proj",
+    "vitis\\conv_layer_real\\conv_layer3_tb.cpp": "vitis\\conv_layer_real\\conv_layer3_proj"
+  }
+}
